@@ -1,0 +1,31 @@
+{
+  "name": "usa-job-agent",
+  "version": "1.0.0",
+  "description": "AI-powered USA Job Discovery Agent",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "worker": "node src/worker-standalone.js",
+    "migrate": "node src/migrate-cli.js",
+    "run-daily": "node src/run-daily-cli.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^10.6.5",
+    "pg": "^8.23.1"
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  }
+}

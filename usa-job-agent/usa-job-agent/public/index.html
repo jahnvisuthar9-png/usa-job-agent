@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USA Job Discovery Agent</title>
+  <meta name="description" content="AI-powered discovery of US jobs from company career pages and job boards, with matching, alerts and application tracking.">
+  <meta name="theme-color" content="#0f2a5f">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#/">
+      <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1d4ed8"/><path d="M9 21l5-10 4 7 2-3 3 6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="10" r="2.4" fill="#fbbf24"/></svg>
+      <span>JobScout <em>USA</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav id="nav" class="nav"></nav>
+  </header>
+  <main id="main" tabindex="-1"><div class="boot">Loading…</div></main>
+  <div id="modalRoot"></div>
+  <div id="toasts" aria-live="polite"></div>
+  <noscript><p class="noscript">This app needs JavaScript enabled.</p></noscript>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
