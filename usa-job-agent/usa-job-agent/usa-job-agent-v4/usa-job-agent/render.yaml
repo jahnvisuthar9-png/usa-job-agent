@@ -1,0 +1,32 @@
+# Render Blueprint – free web service + free Postgres.
+services:
+  - type: web
+    name: usa-job-agent
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: usa-job-agent-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CRON_SECRET
+        generateValue: true
+      - key: RUN_WORKER
+        value: "true"
+      - key: RUN_SCHEDULER
+        value: "true"
+
+databases:
+  - name: usa-job-agent-db
+    plan: free
+    region: oregon
